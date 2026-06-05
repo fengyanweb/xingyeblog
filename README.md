@@ -57,7 +57,7 @@ web/
 
 ```bash
 # 1. 克隆项目
-git clone <your-repo-url>
+git clone https://github.com/fengyanweb/xingyeblog.git
 cd web
 
 # 2. 安装依赖
