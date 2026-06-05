@@ -1,0 +1,6 @@
+{
+  "name": "二次元个人博客",
+  "description": "一款精美且极具创意的二次元风格个人博客及内容分享站，包含主视觉Banner、文章浏览与搜索、标签分类筛选、动漫风互动评论区、博主时光轴与画廊，以及功能完备的后台管理系统。搭配 Gemini 智能二次元助理进行陪聊与互动评论回复。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
